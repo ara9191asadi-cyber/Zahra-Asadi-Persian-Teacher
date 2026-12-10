@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>گنجینه ادب | ادبیات فارسی</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Vazirmatn:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f9f3e8 0%, #f0e6d3 100%);
+            font-family: 'Vazirmatn', sans-serif;
+            color: #3e2e1f;
+            line-height: 1.8;
+            padding: 2rem 1rem;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 250, 240, 0.7);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-radius: 3.5rem 3.5rem 2rem 2rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(200, 170, 140, 0.2);
+            padding: 2.5rem 2.8rem;
+            transition: all 0.2s ease;
+        }
+
+        /* header */
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            border-bottom: 2px dashed #dac5b0;
+            padding-bottom: 1.8rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .brand-icon {
+            font-size: 2.8rem;
+            line-height: 1;
+        }
+
+        .brand h1 {
+            font-family: 'Noto Nastaliq Urdu', 'Vazirmatn', serif;
+            font-weight: 700;
+            font-size: 2.8rem;
+            background: linear-gradient(135deg, #7c5f4a, #4d3524);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: 2px;
+            text-shadow: 4px 4px 12px rgba(120, 80, 50, 0.1);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            font-weight: 400;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #5f4635;
+            font-size: 1.1rem;
+            padding: 0.4rem 0.2rem;
+            border-bottom: 2px solid transparent;
+            transition: 0.25s ease;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            border-bottom-color: #b48a6e;
+            color: #3e2417;
+            transform: translateY(-2px);
+        }
+
+        /* hero */
+        .hero {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" opacity="0.1"><path d="M0 60 Q 50 20 100 60 T 200 60 T 300 60 T 400 60 L 400 120 L 0 120 Z" fill="%237c5f4a"/><circle cx="80" cy="30" r="6" fill="%23b48a6e"/><circle cx="250" cy="20" r="8" fill="%23b48a6e"/><circle cx="340" cy="40" r="5" fill="%23b48a6e"/></svg>') repeat-x bottom;
+            padding: 2.5rem 0 3.5rem 0;
+            text-align: center;
+            border-radius: 2rem;
+            margin-bottom: 2.5rem;
+            background-color: #f2e7db;
+            background-blend-mode: overlay;
+        }
+
+        .hero h2 {
+            font-family: 'Noto Nastaliq Urdu', 'Vazirmatn', serif;
+            font-size: 3.2rem;
+            font-weight: 700;
+            color: #3f2c1b;
+            margin-bottom: 0.6rem;
+            letter-spacing: 4px;
+            text-shadow: 0 4px 16px rgba(150, 100, 60, 0.15);
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            color: #5b4030;
+            background: rgba(255, 242, 228, 0.6);
+            display: inline-block;
+            padding: 0.3rem 2.2rem;
+            border-radius: 60px;
+            backdrop-filter: blur(4px);
+            box-shadow: 0 2px 12px rgba(160, 120, 80, 0.08);
+        }
+
+        /* content grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.2rem;
+            margin: 3rem 0 2.5rem;
+        }
+
+        .card {
+            background: rgba(255, 248, 238, 0.6);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            border-radius: 2.8rem 1.2rem 2.8rem 1.2rem;
+            padding: 1.8rem 1.8rem 2rem;
+            box-shadow: 0 12px 28px -8px rgba(80, 50, 30, 0.12), 0 0 0 1px #efe3d4;
+            transition: all 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.1);
+            border: 1px solid rgba(255, 235, 215, 0.5);
+        }
+
+        .card:hover {
+            transform: translateY(-8px) scale(1.01);
+            box-shadow: 0 28px 40px -12px rgba(60, 40, 20, 0.2);
+            background: rgba(255, 245, 230, 0.8);
+            border-color: #dbbc9f;
+        }
+
+        .card-icon {
+            font-size: 2.6rem;
+            margin-bottom: 0.2rem;
+            display: inline-block;
+        }
+
+        .card h3 {
+            font-family: 'Noto Nastaliq Urdu', 'Vazirmatn', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #4d3221;
+            margin: 0.4rem 0 0.8rem;
+            letter-spacing: 1px;
+            border-right: 6px solid #c7a588;
+            padding-right: 0.8rem;
+        }
+
+        .card p {
+            color: #3e2d1e;
+            font-weight: 300;
+            margin-bottom: 1.2rem;
+        }
+
+        .card .verse {
+            font-family: 'Noto Nastaliq Urdu', 'Vazirmatn', serif;
+            font-size: 1.5rem;
+            line-height: 2.2rem;
+            color: #2f1f12;
+            background: rgba(215, 185, 160, 0.15);
+            padding: 0.8rem 1rem;
+            border-radius: 2rem 0.5rem 2rem 0.5rem;
+            border-right: 4px solid #b48a6e;
+            margin-top: 0.6rem;
+            font-weight: 400;
+        }
+
+        .card .verse small {
+            font-size: 0.9rem;
+            font-family: 'Vazirmatn', sans-serif;
+            display: block;
+            color: #6f5542;
+            margin-top: 0.4rem;
+            font-weight: 300;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #dccbbc;
+            color: #3e2a1b;
+            padding: 0.5rem 1.8rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 500;
+            margin-top: 1rem;
+            border: 1px solid #c7af98;
+            transition: 0.2s;
+            backdrop-filter: blur(4px);
+            background: rgba(215, 190, 170, 0.3);
+            border-color: #bd9f86;
+        }
+
+        .btn:hover {
+            background: #b69378;
+            color: #fef7ed;
+            border-color: #9c7a60;
+            box-shadow: 0 6px 14px rgba(120, 80, 50, 0.2);
+        }
+
+        /* quote section */
+        .quote-section {
+            background: #e9dbcd;
+            background-image: radial-gradient(circle at 10% 20%, rgba(255, 215, 185, 0.2) 0%, transparent 60%);
+            border-radius: 4rem 1.5rem 4rem 1.5rem;
+            padding: 2.2rem 2.8rem;
+            margin: 2.8rem 0 2rem;
+            text-align: center;
+            box-shadow: inset 0 2px 8px rgba(255, 230, 200, 0.6), 0 10px 24px -12px #6b4f39;
+        }
+
+        .quote-section blockquote {
+            font-family: 'Noto Nastaliq Urdu', 'Vazirmatn', serif;
+            font-size: 2rem;
+            color: #2e1b0e;
+            position: relative;
+        }
+
+        .quote-section blockquote::before {
+            content: "ﭑ";
+            font-size: 3.2rem;
+            color: #a07f64;
+            opacity: 0.3;
+            position: absolute;
+            right: -2rem;
+            top: -1rem;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+
+        .quote-section .author {
+            font-family: 'Vazirmatn', sans-serif;
+            font-size: 1.1rem;
+            color: #5d4232;
+            margin-top: 0.8rem;
+            letter-spacing: 2px;
+        }
+
+        .footer {
+            border-top: 2px dashed #dccbbc;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            color: #5d4a38;
+            font-size: 0.95rem;
+        }
+
+        .footer span {
+            opacity: 0.8;
+        }
+
+        .footer .social {
+            display: flex;
+            gap: 1.2rem;
+        }
+
+        .footer .social a {
+            color: #6a4f3a;
+            text-decoration: none;
+            font-size: 1.3rem;
+            transition: 0.2s;
+            padding: 0 0.2rem;
+        }
+
+        .footer .social a:hover {
+            color: #3a2618;
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 680px) {
+            .container {
+                padding: 1.5rem;
+            }
+            .header {
+                flex-direction: column;
+                align-items: start;
+                gap: 1rem;
+            }
+            .nav-links {
+                gap: 1.2rem;
+                flex-wrap: wrap;
+            }
+            .hero h2 {
+                font-size: 2.4rem;
+            }
+            .hero p {
+                font-size: 1.1rem;
+                padding: 0.2rem 1.4rem;
+            }
+            .quote-section blockquote {
+                font-size: 1.6rem;
+            }
+            .card .verse {
+                font-size: 1.3rem;
+            }
+        }
+
+        /* extra touch */
+        .float-pattern {
+            position: fixed;
+            top: -20%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(195, 160, 130, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: -1;
+        }
+        .float-pattern2 {
+            position: fixed;
+            bottom: -10%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(155, 120, 90, 0.04) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <div class="float-pattern"></div>
+    <div class="float-pattern2"></div>
+    <div class="container">
+
+        <!-- header -->
+        <header class="header">
+            <div class="brand">
+                <span class="brand-icon">🖋️</span>
+                <h1>گنجینهٔ ادب</h1>
+            </div>
+            <div class="nav-links">
+                <a href="#">خانه</a>
+                <a href="#">شاعران</a>
+                <a href="#">غزلیات</a>
+                <a href="#">رباعیات</a>
+                <a href="#">درباره</a>
+            </div>
+        </header>
+
+        <!-- hero -->
+        <div class="hero">
+            <h2>نغمهٔ جاودان پارسی</h2>
+            <p>از رودکی تا شاملو، جاری در کویر جان</p>
+        </div>
+
+        <!-- main cards -->
+        <div class="content-grid">
+
+            <div class="card">
+                <div class="card-icon">🌹</div>
+                <h3>حافظ</h3>
+                <p>لطیف‌ترین غزل‌های عرفانی و عاشقانه، زمزمه‌ای از راز دل.</p>
+                <div class="verse">
+                    «الا یا ایها الساقی ادر کأساً و ناولها»
+                    <small>— دیوان حافظ</small>
+                </div>
+                <a href="#" class="btn">خواندن غزل</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">☀️</div>
+                <h3>مولانا</h3>
+                <p>شور و مستیِ بی‌نهایت، سماعی در آسمان معنا.</p>
+                <div class="verse">
+                    «بشنو از نی چون حکایت می‌کند»
+                    <small>— مثنوی معنوی</small>
+                </div>
+                <a href="#" class="btn">شنیدن نی</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🌙</div>
+                <h3>سعدی</h3>
+                <p>شیرین‌ترین حکایت‌های اخلاقی و عشق زمینی و آسمانی.</p>
+                <div class="verse">
+                    «بنی آدم اعضای یکدیگرند»
+                    <small>— گلستان سعدی</small>
+                </div>
+                <a href="#" class="btn">خوانش حکایت</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">✨</div>
+                <h3>فردوسی</h3>
+                <p>حماسهٔ ملی ایران، پهلوانی و نام و ننگ جاودان.</p>
+                <div class="verse">
+                    «چو ایران نباشد تن من مباد»
+                    <small>— شاهنامه</small>
+                </div>
+                <a href="#" class="btn">سخن دیرین</a>
+            </div>
+        </div>
+
+        <!-- quote -->
+        <div class="quote-section">
+            <blockquote>
+                «هر چه بر ما گذرد از لبِ جان می‌شنویم / ما نوای نای و نی را بی‌زبان می‌شنویم»
+            </blockquote>
+            <div class="author">— از دفتر دل، به روایت ادب پارسی</div>
+        </div>
+
+        <!-- footer -->
+        <footer class="footer">
+            <span>🪷 گنجینهٔ ادب • پاسداشت هزاره‌های شعر فارسی</span>
+            <div class="social">
+                <a href="#" aria-label="تلگرام">📜</a>
+                <a href="#" aria-label="اینستاگرام">🖌️</a>
+                <a href="#" aria-label="توییتر">📚</a>
+            </div>
+            <span>✨ با عشق و بیداری</span>
+        </footer>
+
+    </div>
+</body>
+</html>
+</body>
+</html>
